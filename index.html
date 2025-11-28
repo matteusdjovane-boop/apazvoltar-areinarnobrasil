@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estratégias de Segurança em Bairros</title>
+    <!-- Incluindo Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Definindo a fonte Inter (ou fallback sans-serif) e estilos globais */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc; /* Fundo suave */
+            color: #1f2937; /* Texto principal escuro */
+        }
+        /* Estilo para a caixa de Aplicação Local */
+        .local-application {
+            background-color: #e0f2fe; /* Azul claro para destaque */
+            border-left: 4px solid #0284c7; /* Borda azul primário */
+        }
+    </style>
+    <!-- Configuração customizada do Tailwind para cores -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#0284c7', /* Cor principal para botões/destaques */
+                        'secondary-gray': '#4b5563',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <!-- Cabeçalho Principal (Hero Section) -->
+    <header class="bg-primary-blue shadow-lg">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white mb-4">
+                Segurança Começa Aqui.
+            </h1>
+            <p class="text-xl sm:text-2xl text-blue-100 font-light max-w-4xl mx-auto">
+                Estratégias Internacionais para Aumentar a Segurança em Bairros
+            </p>
+            <div class="mt-6">
+                <a href="#estrategias" class="inline-block px-8 py-3 bg-white text-primary-blue font-bold rounded-full text-lg hover:bg-gray-100 transition duration-300 shadow-xl">
+                    Conheça as 7 Estratégias
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção de Estratégias (Cards) -->
+    <main id="estrategias" class="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-center text-secondary-gray mb-12">7 Pilares da Segurança Comunitária</h2>
+
+        <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-3">
+
+            <!-- Estratégia 1: Iluminação Pública Inteligente -->
+            <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-primary-blue">
+                <div class="flex items-center mb-4">
+                    <span class="text-primary-blue text-4xl mr-3">💡</span>
+                    <h3 class="text-xl font-semibold text-primary-blue">1. Iluminação Pública Inteligente</h3>
+                </div>
+                <p class="text-sm text-secondary-gray mb-3 italic">(EUA, Canadá e Holanda)</p>
+
+                <h4 class="font-bold text-gray-700 mt-4">O que fazem:</h4>
+                <ul class="list-disc list-inside text-sm text-gray-600 space-y-1 ml-4">
+                    <li>Postes LED com sensores de movimento.</li>
+                    <li>Iluminação automática em becos e ruas pouco movimentadas.</li>
+                </ul>
+
+                <h4 class="font-bold text-gray-700 mt-4">Resultado:</h4>
+                <p class="text-sm text-green-600 font-medium">→ Redução de até 30% de roubos e agressões.</p>
+
+                <div class="mt-4 p-3 rounded-lg local-application">
+                    <h4 class="font-bold text-primary-blue">Aplicação para o bairro:</h4>
+                    <p class="text-sm text-blue-800 font-medium">✔ Pedir postes em becos escuros. ✔ Iluminação forte em paradas de ônibus e escolas.</p>
+                </div>
+            </div>
+
+            <!-- Estratégia 2: Câmeras com Monitoramento 24h -->
+            <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-primary-blue">
+                <div class="flex items-center mb-4">
+                    <span class="text-primary-blue text-4xl mr-3">👁️</span>
+                    <h3 class="text-xl font-semibold text-primary-blue">2. Câmeras com Monitoramento 24h</h3>
+                </div>
+                <p class="text-sm text-secondary-gray mb-3 italic">(Inglaterra e Japão)</p>
+
+                <h4 class="font-bold text-gray-700 mt-4">O que fazem:</h4>
+                <ul class="list-disc list-inside text-sm text-gray-600 space-y-1 ml-4">
+                    <li>Câmeras em pontos estratégicos (esquinas, mercados, escolas).</li>
+                    <li>Monitoramento em centros de controle com resposta rápida.</li>
+                </ul>
+
+                <h4 class="font-bold text-gray-700 mt-4">Resultado:</h4>
+                <p class="text-sm text-green-600 font-medium">→ Queda de 20% a 50% nos furtos em ruas monitoradas.</p>
+
+                <div class="mt-4 p-3 rounded-lg local-application">
+                    <h4 class="font-bold text-primary-blue">Aplicação para o bairro:</h4>
+                    <p class="text-sm text-blue-800 font-medium">✔ Instalar câmeras comunitárias ou municipais. ✔ Parceria com comércio para manutenção.</p>
+                </div>
+            </div>
+
+            <!-- Estratégia 3: Policiamento de Proximidade -->
+            <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-primary-blue">
+                <div class="flex items-center mb-4">
+                    <span class="text-primary-blue text-4xl mr-3">🤝</span>
+                    <h3 class="text-xl font-semibold text-primary-blue">3. Policiamento de Proximidade</h3>
+                </div>
+                <p class="text-sm text-secondary-gray mb-3 italic">(EUA, Chile, Espanha)</p>
+
+                <h4 class="font-bold text-gray-700 mt-4">O que fazem:</h4>
+                <ul class="list-disc list-inside text-sm text-gray-600 space-y-1 ml-4">
+                    <li>Policiais circulam a pé, de bicicleta ou viatura leve.</li>
+                    <li>Dialogam com moradores e comerciantes.</li>
+                </ul>
+
+                <h4 class="font-bold text-gray-700 mt-4">Resultado:</h4>
+                <p class="text-sm text-green-600 font-medium">→ Aumenta confiança e reduz sensação de abandono.</p>
+
+                <div class="mt-4 p-3 rounded-lg local-application">
+                    <h4 class="font-bold text-primary-blue">Aplicação para o bairro:</h4>
+                    <p class="text-sm text-blue-800 font-medium">✔ Criar CONSEGs (Conselhos Comunitários de Segurança). ✔ Reivindicar rondas a pé em horários críticos.</p>
+                </div>
+            </div>
+
+            <!-- Estratégia 4: Urbanismo Defensivo / CPTED -->
+            <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-primary-blue">
+                <div class="flex items-center mb-4">
+                    <span class="text-primary-blue text-4xl mr-3">🌳</span>
+                    <h3 class="text-xl font-semibold text-primary-blue">4. Urbanismo Defensivo (CPTED)</h3>
+                </div>
+                <p class="text-sm text-secondary-gray mb-3 italic">(Canadá e Austrália)</p>
+
+                <h4 class="font-bold text-gray-700 mt-4">O que fazem:</h4>
+                <ul class="list-disc list-inside text-sm text-gray-600 space-y-1 ml-4">
+                    <li>Removem matagais e limpam áreas abandonadas.</li>
+                    <li>Colocam bancos, praças e calçadas amplas.</li>
+                </ul>
+
+                <h4 class="font-bold text-gray-700 mt-4">Resultado:</h4>
+                <p class="text-sm text-green-600 font-medium">→ Redução de criminalidade até 40% em áreas revitalizadas.</p>
+
+                <div class="mt-4 p-3 rounded-lg local-application">
+                    <h4 class="font-bold text-primary-blue">Aplicação para o bairro:</h4>
+                    <p class="text-sm text-blue-800 font-medium">✔ Limpar entulhos. ✔ Pintar muros abandonados. ✔ Podar árvores que escondem postes.</p>
+                </div>
+            </div>
+
+            <!-- Estratégia 5: Redes de Vizinhos -->
+            <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-primary-blue">
+                <div class="flex items-center mb-4">
+                    <span class="text-primary-blue text-4xl mr-3">🏡</span>
+                    <h3 class="text-xl font-semibold text-primary-blue">5. Redes de Vizinhos (Vigilância Mútua)</h3>
+                </div>
+                <p class="text-sm text-secondary-gray mb-3 italic">(Alemanha, Suécia e Portugal)</p>
+
+                <h4 class="font-bold text-gray-700 mt-4">O que fazem:</h4>
+                <ul class="list-disc list-inside text-sm text-gray-600 space-y-1 ml-4">
+                    <li>Moradores observam a rua e avisam sobre suspeitos.</li>
+                    <li>Grupos comunitários para monitorar becos e praças.</li>
+                </ul>
+
+                <h4 class="font-bold text-gray-700 mt-4">Resultado:</h4>
+                <p class="text-sm text-green-600 font-medium">→ Redução de invasões e assaltos em residências.</p>
+
+                <div class="mt-4 p-3 rounded-lg local-application">
+                    <h4 class="font-bold text-primary-blue">Aplicação para o bairro:</h4>
+                    <p class="text-sm text-blue-800 font-medium">✔ Criar "Vizinhança Solidária". ✔ Avisar sobre pessoas desconhecidas rondando.</p>
+                </div>
+            </div>
+
+            <!-- Estratégia 6: Rondas Escolares e Guardas -->
+            <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-primary-blue">
+                <div class="flex items-center mb-4">
+                    <span class="text-primary-blue text-4xl mr-3">🏫</span>
+                    <h3 class="text-xl font-semibold text-primary-blue">6. Rondas Escolares e Guardas</h3>
+                </div>
+                <p class="text-sm text-secondary-gray mb-3 italic">(EUA, Israel e França)</p>
+
+                <h4 class="font-bold text-gray-700 mt-4">O que fazem:</h4>
+                <ul class="list-disc list-inside text-sm text-gray-600 space-y-1 ml-4">
+                    <li>Guardas treinados em portas de escolas.</li>
+                    <li>Acompanhamento de entrada/saída de alunos.</li>
+                </ul>
+
+                <h4 class="font-bold text-gray-700 mt-4">Resultado:</h4>
+                <p class="text-sm text-green-600 font-medium">→ Previne atentados, brigas e tráfico perto de escolas.</p>
+
+                <div class="mt-4 p-3 rounded-lg local-application">
+                    <h4 class="font-bold text-primary-blue">Aplicação para o bairro:</h4>
+                    <p class="text-sm text-blue-800 font-medium">✔ Solicitar guarda municipal nas escolas do bairro. ✔ Instalar câmeras e iluminação na entrada.</p>
+                </div>
+            </div>
+
+            <!-- Estratégia 7: Tecnologia e Apps de Emergência -->
+            <div class="lg:col-span-3 bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-t-4 border-primary-blue">
+                <div class="flex items-center mb-4">
+                    <span class="text-primary-blue text-4xl mr-3">📱</span>
+                    <h3 class="text-xl font-semibold text-primary-blue">7. Tecnologia e Aplicativos de Emergência</h3>
+                </div>
+                <p class="text-sm text-secondary-gray mb-3 italic">(Coreia do Sul, Singapura)</p>
+
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <h4 class="font-bold text-gray-700 mt-4">O que fazem:</h4>
+                        <ul class="list-disc list-inside text-sm text-gray-600 space-y-1 ml-4">
+                            <li>Botão de emergência no celular.</li>
+                            <li>Alarmes conectados diretamente à polícia.</li>
+                            <li>Rastreio imediato em caso de sequestro ou assalto.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-gray-700 mt-4">Resultado:</h4>
+                        <p class="text-sm text-green-600 font-medium">→ Aumenta respostas rápidas. → Diminui casos de agressão em ruas isoladas.</p>
+                    </div>
+                </div>
+
+                <div class="mt-6 p-4 rounded-lg local-application">
+                    <h4 class="font-bold text-primary-blue">Aplicação para o bairro:</h4>
+                    <p class="text-sm text-blue-800 font-medium">✔ Criar apps comunitários de alerta. ✔ Instalar botões de pânico em comércios.</p>
+                </div>
+            </div>
+            
+        </div>
+    </main>
+
+    <!-- Seção de Resultados e Conclusão -->
+    <section class="bg-gray-100 py-16 px-4 sm:px-6 lg:px-8 mt-12">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-primary-blue mb-6">Resultados Onde Essas Estratégias Foram Aplicadas</h2>
+            <div class="space-y-4 text-left text-gray-700">
+                <p class="flex items-start">
+                    <span class="text-green-500 font-extrabold text-xl mr-3">📈</span>
+                    <span class="flex-1">
+                        **Redução de 30% a 60%** dos crimes em bairros iluminados e com câmeras.
+                    </span>
+                </p>
+                <p class="flex items-start">
+                    <span class="text-green-500 font-extrabold text-xl mr-3">🛡️</span>
+                    <span class="flex-1">
+                        **Queda de furtos e assaltos** onde há policiamento comunitário ativo.
+                    </span>
+                </p>
+                <p class="flex items-start">
+                    <span class="text-green-500 font-extrabold text-xl mr-3">🏘️</span>
+                    <span class="flex-1">
+                        Aumento da sensação de segurança e **circulação de famílias** em áreas antes isoladas.
+                    </span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-secondary-gray py-6 text-center">
+        <p class="text-sm text-gray-300">
+            © 2024 Iniciativa de Segurança Comunitária. Unidos pela vizinhança.
+        </p>
+    </footer>
+
+</body>
+</html>
